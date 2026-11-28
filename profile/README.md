@@ -8,7 +8,8 @@ Micro-entreprise française fondée en novembre 2026, avec deux activités :
 
 ## Galerie Menteuse
 
-Premier jeu du studio : un jeu de bluff en photos, de 2 à 8 joueurs.
+Premier jeu du studio, un jeu de soirée de 2 à 8 joueurs : chacun montre une vraie photo
+de sa galerie et raconte son histoire, vraie ou inventée. Les autres votent : vrai ou mytho ?
 Jouer sur **[galerie-menteuse.fr](https://galerie-menteuse.fr)**.
 
 ## Contact
