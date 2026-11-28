@@ -1,81 +1,81 @@
-<div align="center">
+<a href="https://foliobytes.fr">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
+    <img src="assets/banner-light.png" alt="FolioBytes : on conçoit et on livre des projets SI et des jeux. Île-de-France, depuis novembre 2026." width="100%" />
+  </picture>
+</a>
 
-<img src="assets/foliobytes-logo.svg" alt="FolioBytes" width="96" height="96" />
+<p align="center">
+  <a href="https://foliobytes.fr"><b>foliobytes.fr</b></a> ·
+  <a href="https://galerie-menteuse.fr"><b>Galerie Menteuse</b></a> ·
+  <a href="https://facture-b2b.vercel.app/"><b>FactureB2B</b></a> ·
+  <a href="mailto:contact@foliobytes.fr"><b>contact@foliobytes.fr</b></a>
+  <br />
+  <sub>Français · <a href="#english">English</a></sub>
+</p>
 
-# FolioBytes
+**FolioBytes** est une micro-entreprise française à deux portes : d'un côté, des projets SI et data
+menés de bout en bout pour les entreprises ; de l'autre, un studio qui imagine, construit et met en
+ligne ses propres jeux.
 
-**Projets SI, data et jeux en ligne.**<br />
-<sub>Micro-entreprise française · Île-de-France · depuis novembre 2026</sub>
-
-[foliobytes.fr](https://foliobytes.fr) · [Galerie Menteuse](https://galerie-menteuse.fr) · [contact@foliobytes.fr](mailto:contact@foliobytes.fr)
-
-<sub>**Français** · [English](#english)</sub>
-
-</div>
-
----
-
-## Deux portes, un atelier
-
-| | |
-| --- | --- |
-| **Porte A · Entreprises** | Pilotage de projets SI et data, tableaux de bord, outils sur mesure quand le tableur ne suffit plus, et [FactureB2B](https://facture-b2b.vercel.app/) pour la facturation des indépendants et des PME. |
-| **Porte B · Studio** | Des jeux imaginés, construits, testés avec de vrais joueurs et mis en ligne. Premier titre : Galerie Menteuse. |
+<p>
+  <a href="https://foliobytes.fr/#entreprises"><img src="assets/door-a.png" alt="Porte A, Entreprises : projets SI et data, tableaux de bord, outils sur mesure, et FactureB2B pour la facturation." width="49.5%" /></a>
+  <a href="https://galerie-menteuse.fr"><img src="assets/door-b.png" alt="Porte B, Studio : des jeux imaginés, construits et mis en ligne. Premier titre : Galerie Menteuse." width="49.5%" /></a>
+</p>
 
 ## Galerie Menteuse
 
-<img src="assets/galerie-menteuse.png" alt="Cartes Galerie Menteuse : vrai ou mytho ?" width="160" align="right" />
+<a href="https://galerie-menteuse.fr"><img src="assets/galerie-menteuse.png" alt="Deux cartes Galerie Menteuse : vrai ou mytho ?" width="150" align="right" /></a>
 
-Un jeu de soirée en ligne, **de 2 à 8 joueurs**. Chacun tire ses cartes, choisit des photos de sa
-galerie et raconte une histoire, vraie ou inventée. Les autres votent : **vrai ou mytho ?**
+Le premier jeu du studio : un jeu de soirée en ligne, **de 2 à 8 joueurs**. Chacun tire ses cartes,
+choisit des photos de sa galerie et raconte une histoire, vraie ou inventée.
+Les autres votent : **vrai ou mytho ?**
 
-Temps réel · visio intégrée · téléphone et ordinateur
+`Temps réel` `Visio intégrée` `5 types de cartes` `Téléphone et ordinateur`
 
 **[Jouer maintenant →](https://galerie-menteuse.fr)**
 
 <br clear="right" />
 
-## Produits
+## En ligne
 
-| Produit | En bref | Technologies | État |
-| --- | --- | --- | --- |
-| [Galerie Menteuse](https://galerie-menteuse.fr) | Jeu de soirée en ligne, 2 à 8 joueurs | React Native, TypeScript, WebRTC | En ligne |
-| [FactureB2B](https://facture-b2b.vercel.app/) | Devis, factures, acomptes et avoirs, TVA française | Next.js, TypeScript, PostgreSQL | En ligne |
+| Produit | En bref | Technologies |
+| --- | --- | --- |
+| **[Galerie Menteuse](https://galerie-menteuse.fr)** | Jeu de soirée en ligne, imaginé, développé et testé avec de vrais joueurs | React Native · TypeScript · WebRTC |
+| **[FactureB2B](https://facture-b2b.vercel.app/)** | Devis, factures, acomptes et avoirs en PDF pour indépendants et PME, aux règles de TVA françaises | Next.js · TypeScript · PostgreSQL |
 
-Missions SI et data, outils et tableaux de bord livrés : [foliobytes.fr](https://foliobytes.fr).
-
-## Technologies
-
-`TypeScript` · `React Native` · `Next.js` · `Node.js` · `PostgreSQL` · `WebRTC` · `Python` ·
-`SQL` · `BigQuery` · `Power BI` · `Google Cloud` (certifié Associate Cloud Engineer)
+Côté entreprises : pilotage de projets SI, tableaux de bord (Power BI, Looker Studio), chaînes de
+données sur Google Cloud et outils sur mesure. Le détail est sur [foliobytes.fr](https://foliobytes.fr/#entreprises).
 
 ## Travailler ensemble
 
-Un projet SI ou data, un outil sur mesure, une idée de jeu ?
-Écrivez à **[contact@foliobytes.fr](mailto:contact@foliobytes.fr)**.
+Un projet SI ou data, un outil sur mesure, une idée de jeu ? Écrivez à
+**[contact@foliobytes.fr](mailto:contact@foliobytes.fr)**.
 
-Une faille de sécurité à signaler : voir la [politique de sécurité](https://github.com/Foliobytes/.github/blob/main/SECURITY.md).
+<sub>Signaler une faille : [politique de sécurité](https://github.com/Foliobytes/.github/blob/main/SECURITY.md) ·
+Contribuer : [guide de contribution](https://github.com/Foliobytes/.github/blob/main/CONTRIBUTING.md) ·
+FolioBytes, SIREN 132 596 230, R.C.S. Créteil</sub>
 
 ---
 
 <a id="english"></a>
 
-<div align="center">
+<details>
+<summary><b>English</b></summary>
 
-<sub>[Français](#foliobytes) · **English**</sub>
+<br />
 
-</div>
+**FolioBytes** is a French micro-company (Île-de-France, founded in November 2026) with two doors:
 
-## FolioBytes, in English
-
-FolioBytes is a French micro-company (Île-de-France, founded in November 2026) with two doors:
-
-- **For companies**: IT and data project management, dashboards, custom tools, and
+- **For companies**: IT and data projects delivered end to end, dashboards, custom tools, and
   [FactureB2B](https://facture-b2b.vercel.app/), an invoicing platform for freelancers and SMEs.
-- **Studio**: online games, designed, built, playtested and shipped in-house.
-  First title: **[Galerie Menteuse](https://galerie-menteuse.fr)**, a party game for 2 to 8
-  players. Everyone shows real photos from their gallery and tells a story, true or made up.
-  The others vote: true or lie? (The game is in French.)
+- **Studio**: online games designed, built, playtested and shipped in-house. First title:
+  **[Galerie Menteuse](https://galerie-menteuse.fr)**, a party game for 2 to 8 players. Everyone
+  picks real photos from their gallery and tells a story, true or made up. The others vote:
+  true or lie? The game is in French.
 
-Contact: **[contact@foliobytes.fr](mailto:contact@foliobytes.fr)** ·
-Security: [security policy](https://github.com/Foliobytes/.github/blob/main/SECURITY.md)
+Get in touch: **[contact@foliobytes.fr](mailto:contact@foliobytes.fr)** ·
+[Security policy](https://github.com/Foliobytes/.github/blob/main/SECURITY.md) ·
+[Contributing](https://github.com/Foliobytes/.github/blob/main/CONTRIBUTING.md)
+
+</details>
