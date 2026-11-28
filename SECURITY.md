@@ -3,8 +3,8 @@
 <sub>**Français** · [English](#security-policy)</sub>
 
 Cette politique s'applique à tous les dépôts de l'organisation FolioBytes qui n'ont pas la leur,
-ainsi qu'aux services en ligne : [galerie-menteuse.fr](https://galerie-menteuse.fr),
-[foliobytes.fr](https://foliobytes.fr) et [FactureB2B](https://facture-b2b.vercel.app/).
+ainsi qu'aux sites et services en ligne édités par FolioBytes
+(liste sur [foliobytes.fr](https://foliobytes.fr)).
 
 ## Signaler une faille
 
@@ -49,8 +49,8 @@ Il n'y a pas de programme de récompense (bug bounty).
 
 <sub>[Français](#politique-de-sécurité) · **English**</sub>
 
-This policy covers every FolioBytes repository that has none of its own, and the online services:
-galerie-menteuse.fr, foliobytes.fr and FactureB2B.
+This policy covers every FolioBytes repository that has none of its own, and the websites and
+online services published by FolioBytes (listed on [foliobytes.fr](https://foliobytes.fr)).
 
 **Do not open a public issue.** Use **Security → Report a vulnerability** on a public repository
 when available, or e-mail **[contact@foliobytes.fr](mailto:contact@foliobytes.fr)** with the
